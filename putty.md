@@ -1,6 +1,8 @@
 ## puttyのダウンロード
 
-[[PuTTYrv]](https://www.ranvis.com/putty)
+[PuTTYrv](https://www.ranvis.com/putty)
+
+https://www.ranvis.com/putty
 
 ## puttyの移行
 
