@@ -34,17 +34,17 @@ regファイルがあるディレクトリまで移動し下記のコマンド�
 
 
 ```
- &quot;Font&quot;=&quot;Terminal&quot;
-     ↓
- &quot;Font&quot;=&quot;ＭＳ ゴシック&quot;
+"Font"="Terminal"
+    ↓
+"Font"="ＭＳ ゴシック"
 ```
 
 置換機能で
 
 ```
- ^(&quot;Font&quot;=).*$
-     ↓
- \1&quot;ＭＳ ゴシック&quot;
+^("Font"=).*$
+    ↓
+\1"ＭＳ ゴシック"
 ```
 
 ### フォントサイズの変更
@@ -54,17 +54,17 @@ regファイルがあるディレクトリまで移動し下記のコマンド�
 ポイント数は以下の末尾2桁、16進数
 
 ```
- &quot;FontHeight&quot;=dword:00000011  ← 17ポイント
-     ↓
- &quot;FontHeight&quot;=dword:00000010  ← 16ポイント
+"FontHeight"=dword:00000011  ← 17ポイント
+    ↓
+"FontHeight"=dword:00000010  ← 16ポイント
 ```
 
 置換機能で
 
 ```
- ^(&quot;FontHeight&quot;=).*$
-     ↓
- \1dword:00000010
+^("FontHeight"=).*$
+    ↓
+\1dword:00000010
 ```
 
 
