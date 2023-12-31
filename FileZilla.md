@@ -68,5 +68,5 @@ FileZillaの初期設定をメモ
 
 「Watch locally edited files and prompt to upload modifications」のチェックを取る。
 
-[[ウェブ関連]]
+[[Web関連]]
 
