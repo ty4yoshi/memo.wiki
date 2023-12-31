@@ -1,6 +1,4 @@
-Welcome to the memo wiki!
-
-yoshi(私)の覚え書き＆マニュアル
+Welcome to the memo wiki! yoshi(私)の覚え書き＆マニュアル
 
 内容に責任は持ちません。 内容の転載、リンクもフリー。 もし参考になればどうぞ！
 
