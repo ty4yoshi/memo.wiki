@@ -7,3 +7,4 @@ Welcome to the memo wiki! yoshi(私)の覚え書き＆マニュアル
 
 ### 目次
 * [[レンタルサーバ]]
+* [[Web関連]]
