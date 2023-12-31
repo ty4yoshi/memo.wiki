@@ -2,7 +2,7 @@
 
 便利サイト [HTMLクイックリファレンス](https://www.htmq.com/)
 
-``
+```html
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -13,4 +13,4 @@
 <p>HTML5で作成しました！</p>
 </body>
 </html>
-``
+```
