@@ -5,3 +5,5 @@ Welcome to the memo wiki! yoshi(私)の覚え書き＆マニュアル
 * 一時、[Dokuwiki](https://www.dokuwiki.org/ja:dokuwiki)に浮気しましたが、またpukiwikiに戻した。--- 2017-10-03 (火) 15:44:06
 * pukiwikiからGitHubのwikiに変更した。セットアップするのが面倒だったため、GitHubを利用するこにした。 --- 2023-12-31
 
+## 目次
+* [レンタルサーバ]
