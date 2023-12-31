@@ -9,10 +9,10 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <title>HTML5サンプル</title>
+    <title>Sample</title>
 </head>
 <body>
-    <p>HTML5で作成しました！</p>
+    <p>HTML5 Sample</p>
 </body>
 </html>
 ```
