@@ -38,15 +38,21 @@ FileZillaの初期設定をメモ
 
 シンプルになった。（FFFTP風にしてみた）
 
+![ws000112](https://github.com/ty4yoshi/memo/assets/1836835/f04ff2e0-4096-4db5-8d50-68c5571a4e20)
+
 ## 設定
 
 メニュー　＝＞　編集(E)　＝＞　設定(S)...
+
+![ws000110](https://github.com/ty4yoshi/memo/assets/1836835/c45b2b5b-605d-43d4-b70d-2aac0078cbf9)
 
 おすすめの初期設定は、以下の設定です。
 
 ### ファイルのダブルクリックで転送はしない
 
 初期値では、ファイルをダブルクリックすると転送されてしまう。
+
+![ws000111](https://github.com/ty4yoshi/memo/assets/1836835/477ba004-54b8-456e-9c5a-8fc206f11eff)
 
 インターフェイス　＝＞　ファイル一覧　＝＞　ファイルをダブルクリック操作
 
@@ -58,6 +64,8 @@ FileZillaの初期設定をメモ
 
 転送
 
+![ws000113](https://github.com/ty4yoshi/memo/assets/1836835/169e6093-7859-4382-a3fd-3989fa9e7668)
+
 最大同時転送数(T)　を　10　に。
 
 この設定でファイル数が多い場合、劇的に速くなる。
@@ -66,9 +74,13 @@ FileZillaの初期設定をメモ
 
 初期値では、ファイル編集時に以下のメッセージがでる。
 
+![ws000115](https://github.com/ty4yoshi/memo/assets/1836835/36b470ca-a7ba-4e16-b823-2279ea30799d)
+
 このメッセージは必要ないため消す。
 
 ファイル編集
+
+![ws000114](https://github.com/ty4yoshi/memo/assets/1836835/018bfda6-ba44-49df-ae0a-88b34a2800a9)
 
 「Watch locally edited files and prompt to upload modifications」のチェックを取る。
 
