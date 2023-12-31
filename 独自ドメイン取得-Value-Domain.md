@@ -1,5 +1,3 @@
-# 独自ドメイン取得 Value-Domain
-
 Value-Domainにて、独自ドメインを取得する方法をメモ
 
 <strong>目次</strong>
