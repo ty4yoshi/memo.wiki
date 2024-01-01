@@ -12,12 +12,9 @@ Value-Domainにて、独自ドメインを取得する方法をメモ
 
 ## 独自ドメインを持っているメリット
 
-dt URLが変わらない
-dd レンタルサーバが変わっても自分のホームページのURLは変わらない。
-dt メールアドレスが変わらない
-dd 独自ドメインで個性的なメールアドレスを長く使える。
-dt <a href="http://www.google.com/apps/intl/ja/business/index.html#utm_campaign=ha_bkws" rel="nofollow">GoogleApps</a>が使える
-dd Google Appsを使えば、レンタルサーバもいらないかも。
+* URLが変わらない --- レンタルサーバが変わっても自分のホームページのURLは変わらない。
+* メールアドレスが変わらない --- 独自ドメインで個性的なメールアドレスを長く使える。
+* <a href="http://www.google.com/apps/intl/ja/business/index.html#utm_campaign=ha_bkws" rel="nofollow">GoogleApps</a>が使える -- Google Appsを使えば、レンタルサーバもいらないかも。
 
 # Value-Domainでのドメイン取得
 
