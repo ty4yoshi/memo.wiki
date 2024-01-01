@@ -14,7 +14,6 @@ Value-Domainにて、独自ドメインを取得する方法をメモ
 
 * URLが変わらない --- レンタルサーバが変わっても自分のホームページのURLは変わらない。
 * メールアドレスが変わらない --- 独自ドメインで個性的なメールアドレスを長く使える。
-* <a href="http://www.google.com/apps/intl/ja/business/index.html#utm_campaign=ha_bkws" rel="nofollow">GoogleApps</a>が使える -- Google Appsを使えば、レンタルサーバもいらないかも。
 
 # Value-Domainでのドメイン取得
 
@@ -48,8 +47,6 @@ Value-Domainでは、ドメイン名により価格が違うため値段を優�
 
 セカンドレベルドメイン名は、かっこいいドメインは大抵使われている。
 ハイフン(-)や数字を追加する事を考える。
-
-例えば、apple.com は取得できないが、apple-v3.com((2011/12/15現在))は取得できる。
 
 ## ユーザー登録
 
