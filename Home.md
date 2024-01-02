@@ -6,6 +6,7 @@ Welcome to the memo wiki! yoshi(私)の覚え書き＆マニュアル
 * pukiwikiからGitHubのwikiに変更した。セットアップするのが面倒だったため、GitHubを利用するこにした。 --- 2023-12-31
 
 ### 目次
+
 * [[レンタルサーバ]]
 * [[Web関連]]
 * [[ソフトウェア]]
