@@ -17,13 +17,5 @@
 </html>
 ```
 
-#### アマゾンのアフェリエイトリンク for Wordpress
-```hmtl
-<a href="--LINK--">
-    <img src="--IMG_LINK--" style="width: 500px; height: auto;"><br>
-    <img src="https://crossover12.com/wp-content/uploads/amazon_btn.png" style="width: 160px; height: auto;" alt="Amazonで検索">
-</a>
-```
-
 
 [[Web関連]]
